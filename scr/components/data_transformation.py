@@ -1,6 +1,5 @@
 import os
 import sys
-from scr.components.data_ingestion import DataIngestion
 from scr.exception import CustomException
 from scr.logger import logging
 import pandas as pd

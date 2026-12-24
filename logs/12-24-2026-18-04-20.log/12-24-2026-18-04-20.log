@@ -1,0 +1,12 @@
+[2026-12-24 18:04:21,448] INFO - NumExpr defaulting to 12 threads.
+[2026-12-24 18:04:24,811] INFO - Entered the data ingestion method or component
+[2026-12-24 18:04:24,851] INFO - Read the dataset as dataframe
+[2026-12-24 18:04:24,858] INFO - Train test split initiated
+[2026-12-24 18:04:24,875] INFO - Ingestion of the data is completed
+[2026-12-24 18:04:24,896] INFO - Read train and test data completed
+[2026-12-24 18:04:24,897] INFO - Obtaining preprocessing object
+[2026-12-24 18:04:24,897] INFO - Numerical columns standard scaling completed
+[2026-12-24 18:04:24,897] INFO - Categorical columns encoding completed
+[2026-12-24 18:04:24,901] INFO - Applying preprocessing object on training dataframe and testing dataframe.
+[2026-12-24 18:04:24,971] INFO - Saved preprocessing object.
+[2026-12-24 18:04:24,972] INFO - Split training and test input data

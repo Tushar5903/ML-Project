@@ -1,0 +1,6 @@
+[2026-12-25 19:13:06,260] INFO - NumExpr defaulting to 12 threads.
+[2026-12-25 19:13:10,573] WARNING -  * Debugger is active!
+[2026-12-25 19:13:10,590] INFO -  * Debugger PIN: 592-215-183
+[2026-12-25 19:13:34,130] INFO - 127.0.0.1 - - [25/Dec/2026 19:13:34] "POST /predict HTTP/1.1" 200 -
+[2026-12-25 19:14:31,958] INFO - 127.0.0.1 - - [25/Dec/2026 19:14:31] "POST /predict HTTP/1.1" 200 -
+[2026-12-25 19:16:27,529] INFO -  * Detected change in 'C:\\Users\\TUSHAR\\OneDrive\\Desktop\\Data Science\\Machin Learning\\app.py', reloading

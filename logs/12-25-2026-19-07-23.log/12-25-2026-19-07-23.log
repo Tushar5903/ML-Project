@@ -1,0 +1,9 @@
+[2026-12-25 19:07:27,700] WARNING -  * Debugger is active!
+[2026-12-25 19:07:27,727] INFO -  * Debugger PIN: 592-215-183
+[2026-12-25 19:07:34,268] INFO - 127.0.0.1 - - [25/Dec/2026 19:07:34] "[35m[1mGET /predict HTTP/1.1[0m" 500 -
+[2026-12-25 19:07:34,547] INFO - 127.0.0.1 - - [25/Dec/2026 19:07:34] "[36mGET /predict?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[2026-12-25 19:07:34,549] INFO - 127.0.0.1 - - [25/Dec/2026 19:07:34] "[36mGET /predict?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2026-12-25 19:07:34,583] INFO - 127.0.0.1 - - [25/Dec/2026 19:07:34] "GET /predict?__debugger__=yes&cmd=resource&f=console.png&s=wmFB9TSOpNOLanmLuMrx HTTP/1.1" 200 -
+[2026-12-25 19:07:34,627] INFO - 127.0.0.1 - - [25/Dec/2026 19:07:34] "[36mGET /predict?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2026-12-25 19:07:34,643] INFO - 127.0.0.1 - - [25/Dec/2026 19:07:34] "[36mGET /predict?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[2026-12-25 19:09:24,256] INFO -  * Detected change in 'C:\\Users\\TUSHAR\\OneDrive\\Desktop\\Data Science\\Machin Learning\\app.py', reloading
